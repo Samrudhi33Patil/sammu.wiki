@@ -1,1 +1,1 @@
-<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/AOT%201.jpg">
+<img src="https://github.com/Samrudhi33Patil/sammu/blob/main/AOT%201.jpg" height=200px width=300px>
